@@ -1,13 +1,7 @@
 Welcome to the CAP_demonslayer wiki!
+# op
+hi
 
-***hiiii
+# dn
 
-
-***
-> 1. * * 
-
-
-* joiiiiiii
-> hi
-##hiiiiiiiiiiiiiiiiiiiiiiiiiii
-***
+lmao
