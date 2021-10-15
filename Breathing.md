@@ -1,5 +1,3 @@
-
-
 ## Water Breathing
 
-## Hinokami Kagura(ひのかみかぐら)
+## Hinokami Kagura(ヒノカミ神楽かぐら)
